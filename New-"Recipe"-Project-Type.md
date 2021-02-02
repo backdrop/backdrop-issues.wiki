@@ -38,7 +38,7 @@ Here is a list of examples of what might be included in a Recipe. This list need
 
 1. Is it possible to uninstall a Recipe? Creating an uninstall process could get complicated and may not be necessary. One way to think about Recipes is that the must be removed manually. We could require that any official Recipe comes with a Readme that includes all the changes the Recipe inflicts up on site (to make it easier for an end user to back these changes out if necessary). 
 2. How to prevent [duplication of machine names](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-771100552) (avoid conflict with existing config)
-3. If dependencies are not present are they automatically downloaded and installed OR is the user notified about dependencies and asked if they wish to proceed, before the Recipe is installed (at which point dependencies would be downloaded)?
+3. If dependencies are not present [are they automatically downloaded and installed](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-770349341) OR is the user notified about dependencies and asked if they wish to proceed, before the Recipe is installed (at which point dependencies would be downloaded)?
 
 ## Resources:
 
