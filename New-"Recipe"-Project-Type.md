@@ -33,6 +33,8 @@ Here is a list of examples of what might be included in a Recipe. This list need
     *  _"that would allow people to click a button to configure a paragraph type -- but perhaps a core "recipe" module would allow some way to do this in a module? e.g. in this case, a recipe for a content type with certain paragraph types pre-configured, or just pre-configuring paragraph types in general (some of which may have dependencies on other modules)."_
 3. [Block Recipes](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-764917616)
     * _"Example: a block who's only function is to hold and display images. The recipe would create the content type (field type?) to hold the images and create the view with block to display the images."_
+4. Wizards
+    * _"I've always wanted core to provide an installer/wizard-like, step-by-step guide to make a site multilingual"_ ([@klonos comment](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-772909485))
 
 ## Questions
 
@@ -40,6 +42,7 @@ Here is a list of examples of what might be included in a Recipe. This list need
     * @BWPanda - [comment](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-764556287) - _"I think we can ditch the idea of 'recipes' being a new type of project that has a version and can be updated, uninstalled, etc. That's complicated (as discussed re. Drupal's Features module). I see recipes as being something you 'install' on an existing site - content types are created, Views are added, etc. Then the site acts just as if you had manually built those things yourself. You can disable or uninstall the individual parts. The recipe doesn't exist after it's been 'installed'."_
 2. How to prevent [duplication of machine names](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-771100552) (avoid conflict with existing config)
 3. If dependencies are not present [are they automatically downloaded and installed](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-770349341) OR is the user notified about dependencies and asked if they wish to proceed, before the Recipe is installed (at which point dependencies would be downloaded)?
+4. Do this need to be a new project type or might it simply be a extension of the current configuration management feature ([Comment by @laryn](https://github.com/backdrop/backdrop-issues/issues/3763#issuecomment-772687817))
 
 ## Resources:
 
