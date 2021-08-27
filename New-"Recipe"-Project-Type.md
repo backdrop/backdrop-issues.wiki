@@ -57,8 +57,8 @@ However, at this point we still have no official policy on what a recipe is and/
 
 ## Resources:
 
-1. Some [simple sample recipes](https://github.com/backdrop-contrib/config_recipes) - Proof of concept
-2. [Config Batch Upload](https://github.com/backdrop-contrib/config_batch_upload) module - Proof of concept
+1. Some [simple sample recipes](https://github.com/backdrop-contrib/config_recipes) - Proof of concept (OLD)
+2. [Config Batch Upload](https://github.com/backdrop-contrib/config_batch_upload) module - Proof of concept (OLD)
 3. Blog post ["Config Recipes for Backdrop CMS"](https://www.triplo.co/blog/config-recipes) - and [Video](https://youtu.be/VgFibVrEZEw)
 4. [Github issue: Add "Recipe" project type to Backdrop](https://github.com/backdrop/backdrop-issues/issues/3763)
 
