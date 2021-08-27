@@ -40,10 +40,10 @@ Here is a list of examples of what might be included in a Recipe. This list need
 
 As of today, the PR for https://github.com/backdrop/backdrop-issues/issues/3224 is RTBC which fixes a bug that was blocking a simple form of recipe that is basically a module with nothing but a .info file and config. With the commit of this PR into core, it will be relatively easy to create and install simple config recipes. 
 
-Here are two example recipes for testing:
+Here are two sample recipes for testing (these are config only modules):
 
-a) Testimonial - https://github.com/stpaultim/testimonial_recipe
-b) FAQ - https://github.com/stpaultim/faq_recipe
+* Testimonial - https://github.com/stpaultim/testimonial_recipe
+* FAQ - https://github.com/stpaultim/faq_recipe
 
 However, at this point we still have no official policy on what a recipe is and/or how to manage them on BackdropCMS.org. 
 
