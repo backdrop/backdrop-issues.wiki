@@ -1,1 +1,1 @@
-Welcome to the backdrop-issues wiki!
+Welcome to the Backdrop Issues wiki!
