@@ -1,4 +1,3 @@
-
 Adding a new PMC Member
 =======================
 

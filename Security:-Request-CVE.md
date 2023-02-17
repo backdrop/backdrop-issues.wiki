@@ -1,5 +1,4 @@
 # Request a CVE
----------------
 
 1) Fill out [the form to request CVE IDs](https://cveform.mitre.org/) directly from the CVE Program Root CNA (currently MITRE)
 

@@ -1,5 +1,4 @@
-Backdrop CMS project template for Platform.sh
-----
+# Backdrop CMS project template for Platform.sh
 
 How to update the Platform.sh Backdrop CMS template to the latest core version.
 

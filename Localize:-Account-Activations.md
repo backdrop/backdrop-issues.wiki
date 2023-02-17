@@ -1,3 +1,5 @@
+# Localize: Account Activation
+
 Use case: A person wants to contribute to the Backdrop translation of a specific
 language.
 

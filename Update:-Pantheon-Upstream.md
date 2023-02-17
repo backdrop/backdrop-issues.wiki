@@ -1,10 +1,10 @@
-Backdrop CMS Pantheon Upstream
-----
+# Backdrop CMS Pantheon Upstream
 
-Instructions to deploy a new Backdrop CMS release tag to the `/backdrop-ops/backdrop-pantheon` upstream.
+Instructions to deploy a new Backdrop CMS release tag to the
+`/backdrop-ops/backdrop-pantheon` upstream.
 
-Tracking Backdrop Pantheon Upstream and Core
----
+## Tracking Backdrop Pantheon Upstream and Core
+
 * Clone the `backdrop-pantheon` repo to your local dev environment
   * `git clone git@github.com:backdrop-ops/backdrop-pantheon.git`
   * Add `/backdrop/backdrop` as a tracked remote
@@ -18,8 +18,7 @@ Tracking Backdrop Pantheon Upstream and Core
         fetch = +refs/heads/*:refs/remotes/core/*
 ```
 
-Deploy a Release
----
+## Deploy a Release
 
 * Change directories to your clone of the `backdrop-ops/backdrop-pantheon` repo
   * `cd {path/to/backdrop-pantheon}`

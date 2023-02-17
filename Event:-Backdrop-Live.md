@@ -1,6 +1,5 @@
-
 Steps to create an online Backdrop LIVE event
-------------------------------------------------
+---------------------------------------------
 
 - [ ] Disable the "Schedule" link in the menu (if not done already)
 - [ ] Decide on a date
@@ -15,5 +14,3 @@ Steps to create an online Backdrop LIVE event
   - [ ] Presentations - Update event default.
 - [ ] Edit the "Schedule" view.
     - change the filter for "event" to the current event node
-
-

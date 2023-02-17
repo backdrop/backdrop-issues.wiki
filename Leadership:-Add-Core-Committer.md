@@ -1,5 +1,4 @@
-
-Adding a new Core committer
+Adding a new Core Committer
 ===========================
 
 When a new core committer is added to the team, there are a number of places
