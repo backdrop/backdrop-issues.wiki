@@ -1,7 +1,9 @@
 # Steps to update Tugboat when a new core release is out
 
 - Go to the `latest` base preview page:
-  https://dashboard.tugboat.qa/60815f1e7ceac0f234c0071e
+  https://dashboard.tugboat.qa/60815f1e7ceac0f234c0071e (only authorized people
+  have access to this - if you need access, ask us in our 
+ [Zulip](https://backdrop.zulipchat.com/) chat).
 - From the `Actions` dropdown, click `Rebuild...`
   - Tick the `Yes, rebuild this preview` checkbox
   - Click the `Rebuild` button
