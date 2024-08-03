@@ -1,0 +1,1 @@
+[placeholder - list of things to manually test with new versions of jQuery]
