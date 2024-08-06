@@ -1,4 +1,4 @@
-List of things to manually test with new versions of jQuery:
+List of things to manually test with new versions of jQuery UI:
 
 ## Core
 
