@@ -1,6 +1,8 @@
 How to update the custom CKEditor build we use for Backdrop CMS
 ---------------------------------------------------------------
 
+CAUTION: this documentation is outdated. With CKEditor 5 we're using npm instead.
+
 1) Visit http://ckeditor.com/builder.
 1) Upload the core/misc/ckeditor/build-config.js file to the site, indicating
    the plugins that are desired.
