@@ -1,6 +1,6 @@
 # Backdrop CMS Quickstart template for Drupal Forge on devpanel
 
-Backdrop security releases and bug fixes should be applied to the template as soon as possible. Whereas releases of a new minor version may be delayed a short time to assess stability before updating the template.
+Backdrop security releases and bug fixes should be applied to the template as soon as possible. However, releases of a new minor version may be delayed a short time to assess stability before updating the template.
 
 How to update the Drupal Forge (devpanel) Backdrop CMS Quickstart template to the latest core version.
 
