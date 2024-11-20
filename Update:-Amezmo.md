@@ -4,4 +4,5 @@ The official Amezmo upstream is located at https://github.com/sdubois/backdrop-a
 
 Steps to update:
 
-1. @todo
+1. Pull the latest from the `backdrop-amezmo` repository
+2. 
