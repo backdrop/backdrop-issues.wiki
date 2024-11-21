@@ -1,3 +1,7 @@
+The demo sandboxes on BackdropCMS.org are powered by Tugboat. The repository that holds the Tugboat configuration for our demos is located at https://github.com/backdrop-ops/tugboat-demos.
+
+The demos are built from the Tugboat base preview. Rebuilding the base preview will automatically pull down the latest release of Backdrop (as indicated by the "latest" flag specified by GitHub). So to update Tugboat demos to a new version of Backdrop, the base preview simply needs to be rebuilt.
+
 # Steps to update Tugboat when a new core release is out
 
 - Go to the `latest` base preview page:
@@ -14,4 +18,4 @@
 NOTE: When the base preview is rebuilt, the other previews all expand to
 full-size and can make our quota go over the limit. We can therefore either
 rebuild them as well, or delete them. Since rebuilding them causes them to go
-back to the default state and lose all customisation, we just delete them.
+back to the default state and lose all customization, we just delete them.
