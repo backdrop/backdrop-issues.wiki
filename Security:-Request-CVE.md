@@ -13,7 +13,7 @@
   * Attack type: Remote (always)
   * Impact: only check these boxes if there are matching values in the `Vulnerability` field on our SA, otherwise tick 'Other'
     * Other impact: pull this from the `Vulnerability` field on our SA
-  * Affected component(s): Answer to the best of your ability
+  * Affected component(s): Usually "affected function".
   * Attack vector(s): Answer to the best of your ability
   * Suggested description of the vulnerability for use in the CVE: Copy the `body` from our SA
   * Discoverer(s)/Credits: copy from the `Reported By` field on our SA
