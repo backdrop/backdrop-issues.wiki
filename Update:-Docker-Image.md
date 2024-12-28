@@ -1,6 +1,6 @@
 ## Update Official Backdrop CMS Docker Image
 
-Backdrop CMS images are hosted at (Docker Hub)[https://hub.docker.com/_/backdrop].  
+Backdrop CMS images are hosted at (Docker Hub)[https://hub.docker.com/_/backdrop] .  
 
 This document describes the process of creating a new image, which happens whenever we have a new release of Backdrop CMS.  
 
