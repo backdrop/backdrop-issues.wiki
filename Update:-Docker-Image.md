@@ -1,10 +1,10 @@
 ## Update Official Backdrop CMS Docker Image
 
-Backdrop CMS images are hosted at (Docker Hub)[https://hub.docker.com/_/backdrop] .  
+Backdrop CMS images are hosted at [Docker Hub](https://hub.docker.com/_/backdrop) .  
 
 This document describes the process of creating a new image, which happens whenever we have a new release of Backdrop CMS.  
 
-- The process uses an intermediary repository (Backdrop Docker)[https://github.com/backdrop-ops/backdrop-docker], that assembles all the details about the new release.  
+- The process uses an intermediary repository [Backdrop Docker](https://github.com/backdrop-ops/backdrop-docker), that assembles all the details about the new release.  
 - We create a pull request at the [Docker library Repository](https://github.com/docker-library/official-images/blob/master/library/backdrop).  
 - When the Docker Library pull request is merged, the image is created from the details at Backdrop Docker, and posted at Docker Hub.  
 - After the new image is posted, we test the newly created image to confirm it is working as intended.  
@@ -12,7 +12,7 @@ This document describes the process of creating a new image, which happens whene
 1. Update the [Backdrop Docker repository](https://github.com/backdrop-ops/backdrop-docker)
 2. Create a PR to update the [Docker repository](https://github.com/docker-library/official-images/blob/master/library/backdrop)
 
-### 1. Update the backdrop-ops/backdrop-docker image https://github.com/backdrop-ops/backdrop-docker
+### 1. Update the [Backdrop Docker Image](https://github.com/backdrop-ops/backdrop-docker)
 
 * [ ] File an [issue](https://github.com/backdrop-ops/backdrop-docker/issues)
 
@@ -34,7 +34,7 @@ You will need 2 things:
   * [ ] If Travis tests pass -- Merge the PR
   * [ ] Make a note of the merge commit hash, as you will need it for updating the official docker-library (see next section)
 
-#### Update the README in https://github.com/backdrop-ops/backdrop-docker
+#### Update the README in [Backdrop Docker image](https://github.com/backdrop-ops/backdrop-docker)
 
 * Edit https://github.com/backdrop-ops/backdrop-docker/blob/master/README.md
   * [ ] Update the version numbers in the "Supported tags and respective Dockerfile links" section at the top
@@ -42,7 +42,7 @@ You will need 2 things:
 
 ### 2. Tell the Docker official images to build against the latest source
 
-* A PR needs to be submitted against the (official docker-images repo)[https://github.com/docker-library/official-images/blob/master/library/backdrop]
+* A PR needs to be submitted against the [official docker-images repo](https://github.com/docker-library/official-images/blob/master/library/backdrop)
 
 - [ ] Update the 2 lines starting with  `Tags:`, so to reflect the latest version of Backdrop.
     For example, change from this:
@@ -95,3 +95,5 @@ services:
 ```
   * [ ] Start the project: `docker composer up`
   * [ ] Once the project is loaded, visit the project page, and confirm the latest backdrop release is running: `http:/localhost:8080/admin/reports/status`
+
+Once testing is complete, close the initial issue created in the [Backdrop Docker issue queue](https://github.com/backdrop-ops/backdrop-docker).
