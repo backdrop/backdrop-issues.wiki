@@ -14,7 +14,7 @@ This document describes the process of creating a new image, which happens whene
 
 ### 1. Update the [Backdrop Docker Image](https://github.com/backdrop-ops/backdrop-docker)
 
-* [ ] File an [issue](https://github.com/backdrop-ops/backdrop-docker/issues)
+* [ ] File an [issue](https://github.com/backdrop-ops/backdrop-docker/issues) in the Backdrop Docker issue queue to track the work on this update.
 
 You will need 2 things:
 1. The release tag of the [latest stable Backdrop CMS version](https://github.com/backdrop/backdrop/releases/latest) (which is usually the same as the Backdrop version).
@@ -30,21 +30,18 @@ You will need 2 things:
   * [ ] Update `1/fpm/Dockerfile`:
     * [ ] Update `ENV BACKDROP_VERSION` to the new release tag (point 1 above)
     * [ ] Update `ENV BACKDROP_MD5` to the new md5 hash (point 2.2 above)
-* [ ] Create a Pull Request against https://github.com/backdrop-ops/backdrop-docker
-  * [ ] If Travis tests pass -- Merge the PR
-  * [ ] Make a note of the merge commit hash, as you will need it for updating the official docker-library (see next section)
-
-#### Update the README in [Backdrop Docker image](https://github.com/backdrop-ops/backdrop-docker)
-
-* Edit https://github.com/backdrop-ops/backdrop-docker/blob/master/README.md
-  * [ ] Update the version numbers in the "Supported tags and respective Dockerfile links" section at the top
-  * [ ] Confirm the rest of the file is accurate.
+  * [ ] Update the README.md 
+    * [ ] Update the version numbers in the "Supported tags and respective Dockerfile links" section at the top
+  * [ ] Confirm the rest of the file is accurate
+* [ ] Create a Pull Request with all of the changes listed above
+  * [ ] If Travis tests pass -- Merge the pull request.  
+  * [ ] Make a note of the latest commit hash after the pull request has been merged.  You will need it for updating the official docker-library (see next section)
 
 ### 2. Tell the Docker official images to build against the latest source
 
 * A PR needs to be submitted against the [official docker-images repo](https://github.com/docker-library/official-images/blob/master/library/backdrop)
 
-- [ ] Update the 2 lines starting with  `Tags:`, so to reflect the latest version of Backdrop.
+- [ ] Update the 2 lines starting with  `Tags:`, to reflect the latest version of Backdrop.
     For example, change from this:
 
     `Tags: 1.29.1, 1.29, 1, 1.29.1-apache, 1.29-apache, 1-apache, apache, latest`
