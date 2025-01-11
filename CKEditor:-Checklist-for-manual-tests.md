@@ -10,3 +10,18 @@ If something's missing, please complement, or report in our chat.
 - [ ] Image drag-and-drop upload
 - [ ] Styles configuration and usage in content
 - [ ] Try different editor toolbar setups (less toolbar buttons, more toolbar buttons, different button combinations)
+
+## Caused trouble in the past
+
+**Code block indent lost**
+
+Add a code block (pre) to content, which contains indentation. Save the node, open the node form again.
+
+_Correct behavior:_ Code block indent is the same.
+
+
+**Lists trigger reformat warning**
+
+Add a list (ol or ul) to content, save the node, open the node form again.
+
+_Correct behavior:_ Editor initializes without warnings, the list is unchanged.
