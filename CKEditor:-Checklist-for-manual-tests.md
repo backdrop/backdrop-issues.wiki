@@ -25,3 +25,5 @@ _Correct behavior:_ Code block indent is the same.
 Add a list (ol or ul) to content, save the node, open the node form again.
 
 _Correct behavior:_ Editor initializes without warnings, the list is unchanged.
+
+The problem not only occurs with lists, but also with any nested tag structure, like tables or paragraphs nested in blockquotes.
