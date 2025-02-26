@@ -10,6 +10,7 @@ If something's missing, please complement, or report in our chat.
 - [ ] Image drag-and-drop upload
 - [ ] Styles configuration and usage in content
 - [ ] Try different editor toolbar setups (less toolbar buttons, more toolbar buttons, different button combinations)
+- [ ] Nested tags like tables or lists (save and then re-open the editor)
 
 ## Caused trouble in the past
 
