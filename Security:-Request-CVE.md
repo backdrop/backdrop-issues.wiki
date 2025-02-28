@@ -21,3 +21,5 @@
   * Additional information: other info as appropriate
 
 For an overview, visit the [information page](https://cve.mitre.org/cve/request_id.html)
+
+Note: this documentation is duplicated in our private securty wiki. If chnanges are made here, please have someone update that document to match. 
