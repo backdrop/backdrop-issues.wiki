@@ -57,7 +57,7 @@ contribute to a new language:
 > You wrote, you'd like to translate Backdrop to [LANGUAGE]. I've created the
 > [LANGUAGE] group and activated your user account. As a next step, please visit
 > https://localize.backdropcms.org/translate/languages/[LANGUAGE-CODE], look for
-> the group block at the bottom of the right sidebar, and apply for group
+> the "[LANGUAGE] translation group" block in the sidebar, and use the "Join" link to apply for group
 > membership.
 >
 > As we're not able to evaluate translations into [LANGUAGE], it would make
