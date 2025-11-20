@@ -12,6 +12,7 @@ If something's missing, please complement, or report in our chat.
 - [ ] Try different editor toolbar setups (less toolbar buttons, more toolbar buttons, different button combinations)
 - [ ] Nested tags like tables or lists (save and then re-open the editor)
 - [ ] Create a list (ol or ul) and save the node, make sure, the data-list-item-id attribute got removed from li after saving
+- [ ] Add the Emojis button to the toolbar and open a node form - verify the button is there and functional
 
 ## Caused trouble in the past
 
