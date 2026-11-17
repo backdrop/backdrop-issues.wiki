@@ -30,3 +30,8 @@ Add a list (ol or ul) to content, save the node, open the node form again.
 _Correct behavior:_ Editor initializes without warnings, the list is unchanged.
 
 The problem not only occurs with lists, but also with any nested tag structure, like tables or paragraphs nested in blockquotes.
+
+**Lists trigger reformat warning when multiple editors in form**
+
+Make sure there's another long text field with editor attached to the form.
+Create a list in the second editor, save and reopen the node form.
